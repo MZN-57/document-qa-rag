@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "A document question-answering system using embeddings, vector search, and RAG."
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
-dependencies = []
+dependencies = [
+    "pymupdf>=2.2",
+]
 
 [build-system]
 requires = ["hatchling"]
