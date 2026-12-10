@@ -28,3 +28,6 @@ Thumbs.db
 
 # Windows download metadata
 *:Zone.Identifier
+
+# Testing
+.pytest_cache/
